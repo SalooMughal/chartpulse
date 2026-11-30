@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-11-30",
+    "date": "2026-11-30",
+    "title": "Crypto Market Recap — November 30, 2026",
+    "summary": "Bitcoin is trading at $57,952, down 3.3% over the last 24 hours. Ethereum is trading at $1,618, down 2.2% over the last 24 hours. Solana is trading at $70.33, down 1.4% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 57951.63,
+        "change": -3.32
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1618.4,
+        "change": -2.18
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 70.33,
+        "change": -1.37
+      }
+    ],
+    "headlines": [
+      {
+        "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+        "link": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+        "link": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Core Scientific secures $1.125B loan for AI data center expansion",
+        "link": "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
+        "link": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
+        "link": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "WLFI crash puts World Liberty’s Dolomite borrowing under scrutiny",
+        "link": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
+        "link": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-11-30T20:10:37.852Z"
+  },
+  {
     "id": "digest-2026-11-29",
     "date": "2026-11-29",
     "title": "Crypto Market Recap — November 29, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-01T14:14:37.778Z"
-  },
-  {
-    "id": "digest-2026-10-31",
-    "date": "2026-10-31",
-    "title": "Crypto Market Recap — October 31, 2026",
-    "summary": "Bitcoin is trading at $77,319, up 0.2% over the last 24 hours. Ethereum is trading at $2,246, up 0.2% over the last 24 hours. Solana is trading at $95.65, down 0.5% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 77318.88,
-        "change": 0.18
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 2245.94,
-        "change": 0.22
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 95.65,
-        "change": -0.52
-      }
-    ],
-    "headlines": [
-      {
-        "title": "Blockchain investigator Chainalysis hit by cybersecurity incident",
-        "link": "https://cointelegraph.com/news/blockchain-investigator-chainalysis-hit-by-cybersecurity-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Binance $6.3B record hack sparks pre-election political clashes",
-        "link": "https://cointelegraph.com/news/binance-63b-record-hack-sparks-pre-election-political-chatter?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Binance hackers raced to move billions before it could be frozen",
-        "link": "https://cointelegraph.com/magazine/binance-hackers-raced-to-move-billions-before-could-be-frozen?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Tether’s excess reserves nearly double to $8B as Q3 profit hits $1.5B",
-        "link": "https://cointelegraph.com/news/tethers-excess-reserves-nearly-double-to-8b-as-q3-profit-hits-15b?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Coinbase leads crypto stock selloff following $6.3B Binance hack",
-        "link": "https://cointelegraph.com/markets/coinbase-leads-crypto-stock-selloff-shares-tumble?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Crypto Biz: Bitcoin’s quantum threat is becoming an economic problem",
-        "link": "https://cointelegraph.com/news/bitcoin-quantum-threat-ripple-bank-usdc-vaneck-crypto-biz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Recap: How Binance’s record $6.3B hack unfolded",
-        "link": "https://cointelegraph.com/news/recap-binances-record-63b-hack-unfolded?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "As it happened: Binance’s record $6.3B crypto hack",
-        "link": "https://cointelegraph.com/news/live-updates-binance-63b-hack-linked-to-north-koreas-tradertraitor?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-10-31T13:36:14.027Z"
   }
 ]
