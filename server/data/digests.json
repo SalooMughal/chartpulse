@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-12-02",
+    "date": "2026-12-02",
+    "title": "Crypto Market Recap — December 2, 2026",
+    "summary": "Bitcoin is trading at $59,972, up 0.6% over the last 24 hours. Ethereum is trading at $1,671, up 0.5% over the last 24 hours. Solana is trading at $72.64, up 0.3% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 59971.92,
+        "change": 0.58
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1670.64,
+        "change": 0.54
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 72.64,
+        "change": 0.33
+      }
+    ],
+    "headlines": [
+      {
+        "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
+        "link": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Warren Buffett, billionaire investor and Berkshire icon, dies at 96",
+        "link": "https://cointelegraph.com/news/warren-buffett-billionaire-investor-dies-at-96?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+        "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Binance admits delay in firing executive over suspicious transfers",
+        "link": "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
+        "link": "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
+        "link": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
+        "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-12-02T04:20:56.668Z"
+  },
+  {
     "id": "digest-2026-11-30",
     "date": "2026-11-30",
     "title": "Crypto Market Recap — November 30, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-02T17:00:02.953Z"
-  },
-  {
-    "id": "digest-2026-11-01",
-    "date": "2026-11-01",
-    "title": "Crypto Market Recap — November 1, 2026",
-    "summary": "Bitcoin is trading at $77,837, up 0.5% over the last 24 hours. Ethereum is trading at $2,265, up 0.6% over the last 24 hours. Solana is trading at $94.84, down 0.5% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 77837.35,
-        "change": 0.53
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 2265.1,
-        "change": 0.55
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 94.84,
-        "change": -0.49
-      }
-    ],
-    "headlines": [
-      {
-        "title": "DeepSeek developing AI agent requiring less human input: Report",
-        "link": "https://cointelegraph.com/news/deepseek-developing-ai-agent-requiring-less-human-input-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Binance says phase one of withdrawals opens after $6.3B hack",
-        "link": "https://cointelegraph.com/news/binance-says-phase-one-of-withdrawals-opens-after-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "FBI blames North Korea for record $6.3B Binance hack",
-        "link": "https://cointelegraph.com/news/fbi-blames-north-korea-for-record-63b-binance-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Binance says 90% of stolen assets replenished, targets Sunday withdrawals",
-        "link": "https://cointelegraph.com/news/binance-hack-90-percent-replenished?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Bitcoin held up better than expected after Binance hack, Strive CEO says",
-        "link": "https://cointelegraph.com/markets/bitcoin-binance-hack-strive-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Here’s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Bitcoin turns 18: Has the original rebel grown up?",
-        "link": "https://cointelegraph.com/magazine/bitcoin-turns-18-has-the-original-rebel-grown-up?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Texas brothers sentenced to 15 years in prison for armed crypto robbery, kidnapping",
-        "link": "https://cointelegraph.com/news/texas-brothers-sentenced-to-15-years-in-prison-for-armed-crypto-robbery-kidnapping?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-11-01T14:14:37.778Z"
   }
 ]
