@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-12-03",
+    "date": "2026-12-03",
+    "title": "Crypto Market Recap — December 3, 2026",
+    "summary": "Bitcoin is trading at $55,938, down 5.0% over the last 24 hours. Ethereum is trading at $1,569, down 4.6% over the last 24 hours. Solana is trading at $67.09, down 4.8% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 55937.81,
+        "change": -4.96
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1569.03,
+        "change": -4.61
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 67.09,
+        "change": -4.8
+      }
+    ],
+    "headlines": [
+      {
+        "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+        "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
+        "link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "California becomes 14th state to sue Kalshi over sports contracts",
+        "link": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
+        "link": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
+        "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
+        "link": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
+        "link": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-12-03T08:57:36.429Z"
+  },
+  {
     "id": "digest-2026-12-02",
     "date": "2026-12-02",
     "title": "Crypto Market Recap — December 2, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-03T15:03:09.212Z"
-  },
-  {
-    "id": "digest-2026-11-02",
-    "date": "2026-11-02",
-    "title": "Crypto Market Recap — November 2, 2026",
-    "summary": "Bitcoin is trading at $77,385, down 1.1% over the last 24 hours. Ethereum is trading at $2,266, down 0.3% over the last 24 hours. Solana is trading at $93.26, down 1.2% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 77384.81,
-        "change": -1.08
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 2266.21,
-        "change": -0.26
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 93.26,
-        "change": -1.2
-      }
-    ],
-    "headlines": [
-      {
-        "title": "Strategy spends triple its weekly Bitcoin outlay on STRC buybacks",
-        "link": "https://cointelegraph.com/news/strategy-repurchases-208m-strc-65m-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "AI agent disputes head to ‘Internet Court’ — and a jury of AI agents",
-        "link": "https://cointelegraph.com/magazine/ai-agent-disputes-sent-to-internet-court-and-a-jury-of-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Here’s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Binance taps half its SAFU Bitcoin holdings, releases reserve proof",
-        "link": "https://cointelegraph.com/news/binance-safu-btc-balance-halves-recovery-unclear?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "FATF targets crypto hubs in review of money laundering controls",
-        "link": "https://cointelegraph.com/news/fatf-targeted-crypto-compliance-jurisdiction-reviews?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Binance hackers begin swapping stolen Solana tokens for Bitcoin: Chainalysis",
-        "link": "https://cointelegraph.com/news/binance-hackers-solana-new-phase-laundering-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "From Uptober to Hacktober: Are Bitcoin’s seasonal patterns becoming obsolete?",
-        "link": "https://cointelegraph.com/markets/uptober-hacktober-bitcoin-seasonal-pattern?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Trezor lifts password ceiling after Coldcard’s $100M wallet thefts",
-        "link": "https://cointelegraph.com/news/trezor-wallet-passphrase-limit-128-characters-coldcard-attacks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-11-02T17:00:02.953Z"
   }
 ]
