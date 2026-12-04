@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-12-04",
+    "date": "2026-12-04",
+    "title": "Crypto Market Recap — December 4, 2026",
+    "summary": "Bitcoin is trading at $51,214, down 2.9% over the last 24 hours. Ethereum is trading at $1,558, down 3.3% over the last 24 hours. Solana is trading at $64.4, down 6.2% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 51213.92,
+        "change": -2.92
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1557.68,
+        "change": -3.35
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 64.4,
+        "change": -6.19
+      }
+    ],
+    "headlines": [
+      {
+        "title": "Hyperliquid’s post-quantum technical proposal expected in Q1 2027",
+        "link": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+        "link": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+        "link": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
+        "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Hardware wallet implants may share a source, Mark Karpelès says",
+        "link": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+        "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+        "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-12-04T15:53:22.572Z"
+  },
+  {
     "id": "digest-2026-12-03",
     "date": "2026-12-03",
     "title": "Crypto Market Recap — December 3, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-04T15:22:00.668Z"
-  },
-  {
-    "id": "digest-2026-11-03",
-    "date": "2026-11-03",
-    "title": "Crypto Market Recap — November 3, 2026",
-    "summary": "Bitcoin is trading at $77,247, up 0.7% over the last 24 hours. Ethereum is trading at $2,281, up 1.4% over the last 24 hours. Solana is trading at $93.18, up 1.5% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 77247.35,
-        "change": 0.75
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 2281.23,
-        "change": 1.4
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 93.18,
-        "change": 1.47
-      }
-    ],
-    "headlines": [
-      {
-        "title": "What’s at stake for crypto as the US votes in the 2026 midterms?",
-        "link": "https://cointelegraph.com/news/us-midterms-2026-stake-crypto-election-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Here’s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Moscow Exchange to launch Bitcoin, Ether and USDT trading in December",
-        "link": "https://cointelegraph.com/news/moscow-exchange-bitcoin-ether-usdt-trading-december?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "NEAR token sinks 7% as proposal to cut annual token issuance passes",
-        "link": "https://cointelegraph.com/markets/near-sinks-7-proposal-cut-annual-token-issuance-passes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Binance’s net inflows turn positive at $2.3B as withdrawals expand",
-        "link": "https://cointelegraph.com/news/binances-daily-inflows-positive-18b-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "France postpones 2027 budget vote, crypto exit-tax proposals scrapped",
-        "link": "https://cointelegraph.com/news/france-postpones-2027-budget-vote-reject-crypto-exit-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Bitcoin price threatens $77.7K support loss with recent buyers underwater",
-        "link": "https://cointelegraph.com/markets/bitcoin-price-support-loss-recent-buyers-underwater?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "ARK buys $17M in Coinbase, Circle shares while trimming Bullish",
-        "link": "https://cointelegraph.com/news/ark-buys-coinbase-circle-trims-bullish?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-11-03T15:03:09.212Z"
   }
 ]
