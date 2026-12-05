@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-12-05",
+    "date": "2026-12-05",
+    "title": "Crypto Market Recap — December 5, 2026",
+    "summary": "Bitcoin is trading at $42,139, down 7.3% over the last 24 hours. Ethereum is trading at $1,284, down 9.2% over the last 24 hours. Solana is trading at $53.8, down 6.5% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 42138.5,
+        "change": -7.27
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1283.66,
+        "change": -9.21
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 53.8,
+        "change": -6.5
+      }
+    ],
+    "headlines": [
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Binance announces post-quantum upgrade for blockchain security",
+        "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+        "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+        "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+        "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+        "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+        "link": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+        "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-12-05T16:18:20.005Z"
+  },
+  {
     "id": "digest-2026-12-04",
     "date": "2026-12-04",
     "title": "Crypto Market Recap — December 4, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-05T15:25:09.094Z"
-  },
-  {
-    "id": "digest-2026-11-04",
-    "date": "2026-11-04",
-    "title": "Crypto Market Recap — November 4, 2026",
-    "summary": "Bitcoin is trading at $81,122, up 4.9% over the last 24 hours. Ethereum is trading at $2,444, up 7.6% over the last 24 hours. Solana is trading at $97.81, up 5.5% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 81122.26,
-        "change": 4.89
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 2444.14,
-        "change": 7.59
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 97.81,
-        "change": 5.5
-      }
-    ],
-    "headlines": [
-      {
-        "title": "Here’s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "France backs reporting for self-custodied crypto worth 100K euros or more",
-        "link": "https://cointelegraph.com/news/france-approves-amendment-self-custodied-crypto-wallets-100k?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Canton’s CC rises 4% as SEC staff view it as ‘digital commodity’",
-        "link": "https://cointelegraph.com/markets/cantons-cc-rises-sec-no-action-letter-digital-commodity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Binance hack may be ‘temporary setback’ for crypto, Grayscale’s Pandl says",
-        "link": "https://cointelegraph.com/markets/crypto-market-recovery-grayscale-binance-hack-temporary-setback?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Justin Sun seeks $264K sanctions over World Liberty’s UAE disclosure",
-        "link": "https://cointelegraph.com/news/justin-sun-world-liberty-264k-sanctions-uae-disclosure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Bitcoin ETFs lose $1.16B as Bitwise calls selling ‘short-term’",
-        "link": "https://cointelegraph.com/markets/bitcoin-etf-shed-1-16-billion-bitwise-short-term-risk-off?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "US midterm elections 2026 as it happened: Democrats win control of Congress",
-        "link": "https://cointelegraph.com/news/us-midterms-2026-live-results-and-what-they-mean-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Binance hackers move 81% of stolen Solana, route funds via THORChain",
-        "link": "https://cointelegraph.com/news/binance-hackers-move-81-stolen-solana-route-thorchain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-11-04T15:22:00.668Z"
   }
 ]
