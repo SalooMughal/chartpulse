@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-12-07",
+    "date": "2026-12-07",
+    "title": "Crypto Market Recap — December 7, 2026",
+    "summary": "Bitcoin is trading at $47,705, up 2.8% over the last 24 hours. Ethereum is trading at $1,460, up 2.0% over the last 24 hours. Solana is trading at $59.62, down 2.5% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 47704.52,
+        "change": 2.83
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1459.72,
+        "change": 2.02
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 59.62,
+        "change": -2.5
+      }
+    ],
+    "headlines": [
+      {
+        "title": "Kalshi asks Supreme Court to hold off on sports betting case",
+        "link": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+        "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
+        "link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+        "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+        "link": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
+        "link": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
+        "link": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-12-07T20:43:16.303Z"
+  },
+  {
     "id": "digest-2026-12-06",
     "date": "2026-12-06",
     "title": "Crypto Market Recap — December 6, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-07T13:56:51.633Z"
-  },
-  {
-    "id": "digest-2026-11-06",
-    "date": "2026-11-06",
-    "title": "Crypto Market Recap — November 6, 2026",
-    "summary": "Bitcoin is trading at $75,343, down 0.8% over the last 24 hours. Ethereum is trading at $2,221, down 0.6% over the last 24 hours. Solana is trading at $90.65, up 1.6% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 75342.67,
-        "change": -0.82
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 2221.31,
-        "change": -0.6
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 90.65,
-        "change": 1.63
-      }
-    ],
-    "headlines": [
-      {
-        "title": "What Democrats’ US midterm sweep means for the CLARITY Act",
-        "link": "https://cointelegraph.com/magazine/clarity-act-faces-new-test-under-democratic-congress?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Nigeria sets new crypto licensing rules, bans algorithmic stablecoins",
-        "link": "https://cointelegraph.com/news/nigeria-algorithmic-stablecoin-ban-crypto-licensing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Here’s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Ethereum devs won’t fork Glamsterdam on Hoodi until smart contract risks resolved",
-        "link": "https://cointelegraph.com/news/ethereum-devs-fork-glamsterdam-hoodi-smart-contract-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Solana’s Shanghai event halted over unauthorized promotion: Report",
-        "link": "https://cointelegraph.com/news/solana-shanghai-event-halted-unauthorized-promotion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Binance hackers had 8 weeks of access before $6.3B exploit, Security Alliance estimates",
-        "link": "https://cointelegraph.com/news/binance-hackers-8-weeks-access-63b-exploit-security-alliance?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Bitcoin holds $75K as AI regulation fears see KOSPI halted after 8% crash",
-        "link": "https://cointelegraph.com/markets/bitcoin-holds-ai-regulation-fears-kospi-halted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Greece approves 10% tax on crypto gains starting in 2027",
-        "link": "https://cointelegraph.com/news/greece-approves-10-tax-crypto-gains-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-11-06T14:58:29.608Z"
   }
 ]
