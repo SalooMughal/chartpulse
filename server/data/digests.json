@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-12-08",
+    "date": "2026-12-08",
+    "title": "Crypto Market Recap — December 8, 2026",
+    "summary": "Bitcoin is trading at $47,526, up 0.3% over the last 24 hours. Ethereum is trading at $1,437, down 0.4% over the last 24 hours. Solana is trading at $60.41, up 2.2% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 47525.52,
+        "change": 0.27
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1436.81,
+        "change": -0.35
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 60.41,
+        "change": 2.22
+      }
+    ],
+    "headlines": [
+      {
+        "title": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+        "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+        "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+        "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+        "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+        "link": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
+        "link": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Zcash poll sees near-unanimous support for quantum security measures",
+        "link": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-12-08T19:28:43.806Z"
+  },
+  {
     "id": "digest-2026-12-07",
     "date": "2026-12-07",
     "title": "Crypto Market Recap — December 7, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-08T14:15:38.669Z"
-  },
-  {
-    "id": "digest-2026-11-07",
-    "date": "2026-11-07",
-    "title": "Crypto Market Recap — November 7, 2026",
-    "summary": "Bitcoin is trading at $75,832, up 0.1% over the last 24 hours. Ethereum is trading at $2,243, up 0.3% over the last 24 hours. Solana is trading at $89.87, down 0.2% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 75831.75,
-        "change": 0.13
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 2242.75,
-        "change": 0.33
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 89.87,
-        "change": -0.17
-      }
-    ],
-    "headlines": [
-      {
-        "title": "Bitcoin holders have received eCash — What can you do with it?",
-        "link": "https://cointelegraph.com/magazine/bitcoin-holders-have-received-ecash-what-can-you-with-it?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "US sanctions Canadian money-exchange firms over Iran ties",
-        "link": "https://cointelegraph.com/news/us-sanctions-canadian-money-exchange-firms-over-iran-ties?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Suspicious prediction market activity seen before election poll release: NYT",
-        "link": "https://cointelegraph.com/news/suspicious-prediction-market-activity-seen-before-election-poll-release-nyt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Nvidia may face a more hostile post-election Washington: Report",
-        "link": "https://cointelegraph.com/news/nvidia-may-be-facing-a-more-hostile-post-election-washington-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Here’s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "US Treasury cuts off MEXC over alleged $16B in illicit transactions",
-        "link": "https://cointelegraph.com/news/us-treasury-bans-mexc-over-alleged-16b-illicit-transactions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Gnosis Pay breach exposes card details, personal data and crypto wallet information",
-        "link": "https://cointelegraph.com/news/gnosis-pay-breach-exposes-card-details-personal-data-crypto-wallet-information?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Binance hack is ‘cyber war,’ TRM Labs executive says",
-        "link": "https://cointelegraph.com/interview/trm-labs-binance-hack-interview?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-11-07T13:56:51.633Z"
   }
 ]
