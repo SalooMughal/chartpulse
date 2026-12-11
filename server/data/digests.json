@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-12-11",
+    "date": "2026-12-11",
+    "title": "Crypto Market Recap — December 11, 2026",
+    "summary": "Bitcoin is trading at $46,900, down 7.0% over the last 24 hours. Ethereum is trading at $1,449, down 4.0% over the last 24 hours. Solana is trading at $57.79, down 7.3% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 46900,
+        "change": -7.02
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1449.04,
+        "change": -4.04
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 57.79,
+        "change": -7.33
+      }
+    ],
+    "headlines": [
+      {
+        "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
+        "link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+        "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "US regulators push ahead with crypto rules before Democrats take control",
+        "link": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Ethereum weighs greater power for large validators to counter quantum threats",
+        "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
+        "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
+        "link": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
+        "link": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-12-11T00:01:31.804Z"
+  },
+  {
     "id": "digest-2026-12-09",
     "date": "2026-12-09",
     "title": "Crypto Market Recap — December 9, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-10T15:32:39.707Z"
-  },
-  {
-    "id": "digest-2026-11-09",
-    "date": "2026-11-09",
-    "title": "Crypto Market Recap — November 9, 2026",
-    "summary": "Bitcoin is trading at $74,722, down 0.0% over the last 24 hours. Ethereum is trading at $2,122, down 0.1% over the last 24 hours. Solana is trading at $86.36, down 0.1% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 74722.2,
-        "change": -0.04
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 2122.17,
-        "change": -0.15
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 86.36,
-        "change": -0.1
-      }
-    ],
-    "headlines": [
-      {
-        "title": "Bitcoin, tech stocks brush off Nvidia nerves as analyst mulls $68K target",
-        "link": "https://cointelegraph.com/markets/bitcoin-stocks-nvidia-analyst-68k-target?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Analysts see no broader ‘contagion’ from $6.3B Binance hack",
-        "link": "https://cointelegraph.com/markets/analysts-no-contagion-effect-63b-binance-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Here’s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "The $2.85B Binance hackers lost shows why the UK needs stablecoin freeze rules",
-        "link": "https://cointelegraph.com/opinion/285b-binance-hackers-lost-shows-why-uk-needs-stablecoin-freeze-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Strategy buys 1,036 Bitcoin as BTC holdings climb to 850,364",
-        "link": "https://cointelegraph.com/news/strategy-buy-1036-bitcoin-holdings-850364-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "EU taps industry to set standards for tokenized securities",
-        "link": "https://cointelegraph.com/news/eu-nominations-tokenization-standards-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Coinbase’s US national trust bank charter takes effect",
-        "link": "https://cointelegraph.com/news/coinbase-occ-approval-national-trust-bank-charter?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Robinhood opens access to US IPOs for UK retail investors",
-        "link": "https://cointelegraph.com/news/robinhood-us-ipo-access-uk-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-11-09T17:26:08.771Z"
   }
 ]
