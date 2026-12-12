@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-12-12",
+    "date": "2026-12-12",
+    "title": "Crypto Market Recap — December 12, 2026",
+    "summary": "Bitcoin is trading at $47,259, up 0.7% over the last 24 hours. Ethereum is trading at $1,453, up 0.3% over the last 24 hours. Solana is trading at $57.55, up 0.5% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 47258.86,
+        "change": 0.69
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1452.69,
+        "change": 0.25
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 57.55,
+        "change": 0.45
+      }
+    ],
+    "headlines": [
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "US lawmaker moves to block CFTC’s prediction market framework",
+        "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+        "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Ledger finds 7 more apps affected by private key vulnerability",
+        "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+        "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+        "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+        "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
+        "link": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-12-12T00:26:01.075Z"
+  },
+  {
     "id": "digest-2026-12-11",
     "date": "2026-12-11",
     "title": "Crypto Market Recap — December 11, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-11T15:07:07.089Z"
-  },
-  {
-    "id": "digest-2026-11-10",
-    "date": "2026-11-10",
-    "title": "Crypto Market Recap — November 10, 2026",
-    "summary": "Bitcoin is trading at $73,944, down 1.7% over the last 24 hours. Ethereum is trading at $2,062, down 3.3% over the last 24 hours. Solana is trading at $83.28, down 3.9% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 73944.23,
-        "change": -1.75
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 2062.23,
-        "change": -3.28
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 83.28,
-        "change": -3.86
-      }
-    ],
-    "headlines": [
-      {
-        "title": "Poland’s lower house backs sanctions bill covering crypto freezes",
-        "link": "https://cointelegraph.com/news/poland-bill-freeze-sanctions-crypto-assets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Here’s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Bitcoin’s ‘best buying opportunity ever’ has arrived: Mark Moss",
-        "link": "https://cointelegraph.com/magazine/bitcoins-best-buying-opportunity-ever-has-arrived-mark-moss?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Bitcoin may benefit as global tightening slows, Binance Research says",
-        "link": "https://cointelegraph.com/markets/bitcoin-price-global-tightening-binance-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Coinbase, Kalshi join lawsuit backing CFTC over US stock perp futures",
-        "link": "https://cointelegraph.com/news/coinbase-kalshi-cftc-stock-perpetual-futures-lawsuit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Binance warns iOS flaw could expose crypto wallet keys",
-        "link": "https://cointelegraph.com/news/binance-warns-ios-flaw-could-expose-crypto-wallet-keys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Ex-employee sues Ethereum Foundation and Vitalik Buterin over firing",
-        "link": "https://cointelegraph.com/news/ex-employee-sues-ethereum-foundation-vitalik-buterin-over-firing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Bitcoin price eyes $74K as Fed rate-hike bets hit 96% after Waller speech",
-        "link": "https://cointelegraph.com/markets/bitcoin-price-eyes-74k-fed-rate-hike-expected-after-waller-speech?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-11-10T15:32:39.707Z"
   }
 ]
