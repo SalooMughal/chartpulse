@@ -3,32 +3,47 @@
     "id": "digest-2026-12-12",
     "date": "2026-12-12",
     "title": "Crypto Market Recap — December 12, 2026",
-    "summary": "Bitcoin is trading at $47,259, up 0.7% over the last 24 hours. Ethereum is trading at $1,453, up 0.3% over the last 24 hours. Solana is trading at $57.55, up 0.5% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summary": "Bitcoin is trading at $48,036, up 2.3% over the last 24 hours. Ethereum is trading at $1,464, up 1.0% over the last 24 hours. Solana is trading at $57.62, up 0.6% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
     "summarySource": "template",
     "prices": [
       {
         "sym": "BTC",
         "name": "Bitcoin",
-        "price": 47258.86,
-        "change": 0.69
+        "price": 48036.03,
+        "change": 2.35
       },
       {
         "sym": "ETH",
         "name": "Ethereum",
-        "price": 1452.69,
-        "change": 0.25
+        "price": 1464.08,
+        "change": 1.04
       },
       {
         "sym": "SOL",
         "name": "Solana",
-        "price": 57.55,
-        "change": 0.45
+        "price": 57.62,
+        "change": 0.58
       }
     ],
     "headlines": [
       {
         "title": "Here’s what happened in crypto today",
         "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+        "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+        "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+        "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph"
       },
       {
@@ -50,21 +65,6 @@
         "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
         "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph"
-      },
-      {
-        "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-        "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-        "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
-        "link": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
       }
     ],
     "events": [],
@@ -82,7 +82,7 @@
         "entry": "2,420 - 2,450"
       }
     ],
-    "generatedAt": "2026-12-12T00:26:01.075Z"
+    "generatedAt": "2026-12-12T23:01:51.416Z"
   },
   {
     "id": "digest-2026-12-11",
