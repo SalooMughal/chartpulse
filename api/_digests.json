@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-12-13",
+    "date": "2026-12-13",
+    "title": "Crypto Market Recap — December 13, 2026",
+    "summary": "Bitcoin is trading at $47,795, up 0.4% over the last 24 hours. Ethereum is trading at $1,471, up 0.9% over the last 24 hours. Solana is trading at $57.53, up 0.8% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 47794.68,
+        "change": 0.4
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1470.82,
+        "change": 0.9
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 57.53,
+        "change": 0.77
+      }
+    ],
+    "headlines": [
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+        "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+        "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+        "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+        "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+        "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+        "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "US lawmaker moves to block CFTC’s prediction market framework",
+        "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-12-13T22:47:35.997Z"
+  },
+  {
     "id": "digest-2026-12-12",
     "date": "2026-12-12",
     "title": "Crypto Market Recap — December 12, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-12T15:56:29.487Z"
-  },
-  {
-    "id": "digest-2026-11-11",
-    "date": "2026-11-11",
-    "title": "Crypto Market Recap — November 11, 2026",
-    "summary": "Bitcoin is trading at $73,535, down 0.2% over the last 24 hours. Ethereum is trading at $2,053, up 0.1% over the last 24 hours. Solana is trading at $83.75, up 0.6% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 73535.46,
-        "change": -0.22
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 2052.88,
-        "change": 0.11
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 83.75,
-        "change": 0.61
-      }
-    ],
-    "headlines": [
-      {
-        "title": "Deutsche Bank launches crypto custody for companies and institutions",
-        "link": "https://cointelegraph.com/news/deutsche-bank-debuts-digital-asset-custody-services-eu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Here’s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Paraguay bank collapse shows stablecoins can offer a lifeline... of sorts",
-        "link": "https://cointelegraph.com/magazine/paraguay-bank-collapse-shows-stablecoins-can-offer-a-lifeline-of-sorts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Bitcoin Covenants Part 5: MATT and OP_CHECKCONTRACTVERIFY — How Bitcoin could carry state across transactions",
-        "link": "https://cointelegraph.com/research/bitcoin-covenants-part-5-matt-op-ccv?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "CoreWeave stock jumps 15% premarket after Q3 revenue beats estimates",
-        "link": "https://cointelegraph.com/markets/coreweave-stock-surges-pre-market-q3-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "FSB urgest Turkey to tighten crypto oversight, set stablecoin rules",
-        "link": "https://cointelegraph.com/news/fsb-turkey-crypto-oversight-stablecoin-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Zcash falls below $1,000 for first time since September",
-        "link": "https://cointelegraph.com/markets/zcash-falls-1k-grayscales-1m-ecosystem-commitment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Barclays boosts BlackRock Bitcoin ETF stake 48% as banks expand holdings",
-        "link": "https://cointelegraph.com/news/barclays-blackrock-ibit-boost-key-q3-filings?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-11-11T15:07:07.089Z"
   }
 ]
