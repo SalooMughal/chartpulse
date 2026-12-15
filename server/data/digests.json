@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-12-15",
+    "date": "2026-12-15",
+    "title": "Crypto Market Recap — December 15, 2026",
+    "summary": "Bitcoin is trading at $45,238, down 1.0% over the last 24 hours. Ethereum is trading at $1,381, down 0.2% over the last 24 hours. Solana is trading at $55.31, down 0.9% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 45237.8,
+        "change": -1.02
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1380.96,
+        "change": -0.18
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 55.31,
+        "change": -0.93
+      }
+    ],
+    "headlines": [
+      {
+        "title": "US states sue to block CFTC’s new prediction market rule",
+        "link": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+        "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
+        "link": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "US regulator kicks off stablecoin licensing under new federal rules",
+        "link": "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "US disrupts Akira ransomware network following $3M USDT seizure",
+        "link": "https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Etherscan discloses server breach linked to Microsoft vulnerabilities",
+        "link": "https://cointelegraph.com/news/etherscan-server-breach-linked-microsoft-vulnerabilities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Drift’s $150M recovery plan falls apart as successor exchange shuts down",
+        "link": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-12-15T03:31:33.087Z"
+  },
+  {
     "id": "digest-2026-12-13",
     "date": "2026-12-13",
     "title": "Crypto Market Recap — December 13, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-13T15:19:39.189Z"
-  },
-  {
-    "id": "digest-2026-11-12",
-    "date": "2026-11-12",
-    "title": "Crypto Market Recap — November 12, 2026",
-    "summary": "Bitcoin is trading at $71,437, down 3.4% over the last 24 hours. Ethereum is trading at $2,003, down 2.4% over the last 24 hours. Solana is trading at $81.3, down 2.3% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 71436.66,
-        "change": -3.37
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 2003.46,
-        "change": -2.45
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 81.3,
-        "change": -2.26
-      }
-    ],
-    "headlines": [
-      {
-        "title": "Bitcoin slides toward $71K as Nvidia stock tumbles after Huang steps down",
-        "link": "https://cointelegraph.com/markets/bitcoin-price-drops-71k-stocks-nvidia-huang-resignation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Jensen Huang resigns as Nvidia CEO, exits board; shares plunge 13%",
-        "link": "https://cointelegraph.com/news/jensen-huang-resigns-nvidia-ceo-board-member?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Bit Digital stock falls 5% in pre-market after Q3 revenue miss",
-        "link": "https://cointelegraph.com/news/bit-digital-stock-falls-q3-revenue-miss?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Thailand proposes $148K daily cap on stablecoin deposits and withdrawals",
-        "link": "https://cointelegraph.com/news/thailand-tighter-stablecoin-rules-crypto-exchange?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Crypto hack losses equal 57 cents per $1 earned onchain: Ark’s Valente",
-        "link": "https://cointelegraph.com/news/crypto-hackers-stole-57-cents-every-1-earned-ark?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Are Alt-L1s over? Security, costs drive smaller chains to Ethereum",
-        "link": "https://cointelegraph.com/magazine/are-alt-l1s-over-security-costs-drive-smaller-chains-to-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Uber’s UK banking partner Griffin raises $20M for stablecoin services",
-        "link": "https://cointelegraph.com/news/digital-bank-griffin-100m-valuation-card-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "EU DeFi proposals could push users to riskier platforms, says Coinbase exec",
-        "link": "https://cointelegraph.com/news/eu-defi-riskier-platforms-coinbase-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-11-12T15:56:29.487Z"
   }
 ]
