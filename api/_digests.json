@@ -3,32 +3,32 @@
     "id": "digest-2026-12-16",
     "date": "2026-12-16",
     "title": "Crypto Market Recap — December 16, 2026",
-    "summary": "Bitcoin is trading at $44,814, up 1.3% over the last 24 hours. Ethereum is trading at $1,396, up 1.2% over the last 24 hours. Solana is trading at $55.6, up 1.4% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summary": "Bitcoin is trading at $42,825, down 3.2% over the last 24 hours. Ethereum is trading at $1,316, down 4.6% over the last 24 hours. Solana is trading at $53.12, down 3.1% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
     "summarySource": "template",
     "prices": [
       {
         "sym": "BTC",
         "name": "Bitcoin",
-        "price": 44813.83,
-        "change": 1.3
+        "price": 42824.54,
+        "change": -3.19
       },
       {
         "sym": "ETH",
         "name": "Ethereum",
-        "price": 1396.12,
-        "change": 1.24
+        "price": 1315.97,
+        "change": -4.57
       },
       {
         "sym": "SOL",
         "name": "Solana",
-        "price": 55.6,
-        "change": 1.4
+        "price": 53.12,
+        "change": -3.12
       }
     ],
     "headlines": [
       {
-        "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-        "link": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+        "link": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph"
       },
       {
@@ -37,33 +37,33 @@
         "source": "Cointelegraph"
       },
       {
-        "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
-        "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+        "link": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph"
       },
       {
-        "title": "WisdomTree secures SEC relief for tokenized ETF shares",
-        "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+        "link": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph"
       },
       {
-        "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-        "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+        "link": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph"
       },
       {
-        "title": "Bank of England lays out final terms for sterling stablecoins",
-        "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+        "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph"
       },
       {
-        "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-        "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+        "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph"
       },
       {
-        "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
-        "link": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
+        "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
         "source": "Cointelegraph"
       }
     ],
@@ -82,7 +82,7 @@
         "entry": "2,420 - 2,450"
       }
     ],
-    "generatedAt": "2026-12-16T02:54:54.233Z"
+    "generatedAt": "2026-12-16T17:55:16.856Z"
   },
   {
     "id": "digest-2026-12-15",
