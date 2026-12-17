@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-12-17",
+    "date": "2026-12-17",
+    "title": "Crypto Market Recap — December 17, 2026",
+    "summary": "Bitcoin is trading at $45,351, up 3.1% over the last 24 hours. Ethereum is trading at $1,447, up 6.5% over the last 24 hours. Solana is trading at $56.82, up 4.9% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 45350.74,
+        "change": 3.11
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1446.85,
+        "change": 6.49
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 56.82,
+        "change": 4.93
+      }
+    ],
+    "headlines": [
+      {
+        "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+        "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+        "link": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+        "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+        "link": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+        "link": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+        "link": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+        "link": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-12-17T14:16:56.265Z"
+  },
+  {
     "id": "digest-2026-12-16",
     "date": "2026-12-16",
     "title": "Crypto Market Recap — December 16, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-15T14:42:34.817Z"
-  },
-  {
-    "id": "digest-2026-11-14",
-    "date": "2026-11-14",
-    "title": "Crypto Market Recap — November 14, 2026",
-    "summary": "Bitcoin is trading at $66,478, down 2.6% over the last 24 hours. Ethereum is trading at $1,892, down 1.9% over the last 24 hours. Solana is trading at $74.92, down 4.1% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 66477.98,
-        "change": -2.58
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 1891.5,
-        "change": -1.91
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 74.92,
-        "change": -4.08
-      }
-    ],
-    "headlines": [
-      {
-        "title": "Here’s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Microsoft confirms global outage resolved, rules out cyberattack",
-        "link": "https://cointelegraph.com/news/microsoft-365-outage-resolved-cyberattack-ruled-out?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "MegaETH parent cuts 20% of staff amid restructuring, AI push",
-        "link": "https://cointelegraph.com/news/megaeth-parent-cuts-20-percent-staff-ai-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Bitcoin ETFs shed $2.35B in 2 weeks, BlackRock’s losing streak hits 11",
-        "link": "https://cointelegraph.com/markets/bitcoin-etf-outflows-2-35-billion-blackrock-11-session-streak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "OpenAI launches AI payments in ChatGPT with Visa, Mastercard and Amex",
-        "link": "https://cointelegraph.com/news/openai-ai-payments-chatgpt-wallet-visa-mastercard-amex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Adam Back makes case for simpler security as Blockstream launches Bitcoin custody system",
-        "link": "https://cointelegraph.com/news/adam-back-simpler-security-blockstream-bitcoin-custody-system?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Kraken parent Payward gains market share as slower trading weighs on earnings",
-        "link": "https://cointelegraph.com/news/kraken-parent-payward-gains-market-share-slower-trading-earnings?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "US regulators move ahead on crypto trust charters as Senate scrutiny grows",
-        "link": "https://cointelegraph.com/news/us-regulators-crypto-trust-charters-senate-scrutiny-grows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-11-14T14:05:37.501Z"
   }
 ]
