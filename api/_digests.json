@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-12-18",
+    "date": "2026-12-18",
+    "title": "Crypto Market Recap — December 18, 2026",
+    "summary": "Bitcoin is trading at $43,912, down 1.9% over the last 24 hours. Ethereum is trading at $1,425, down 0.7% over the last 24 hours. Solana is trading at $54.75, down 2.3% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 43911.67,
+        "change": -1.92
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1425.2,
+        "change": -0.72
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 54.75,
+        "change": -2.28
+      }
+    ],
+    "headlines": [
+      {
+        "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+        "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "OKX credits regulated derivatives for its European volume surge",
+        "link": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+        "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+        "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
+        "link": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+        "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+        "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-12-18T13:47:39.417Z"
+  },
+  {
     "id": "digest-2026-12-17",
     "date": "2026-12-17",
     "title": "Crypto Market Recap — December 17, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-16T16:57:45.142Z"
-  },
-  {
-    "id": "digest-2026-11-15",
-    "date": "2026-11-15",
-    "title": "Crypto Market Recap — November 15, 2026",
-    "summary": "Bitcoin is trading at $64,650, up 0.8% over the last 24 hours. Ethereum is trading at $1,809, up 2.3% over the last 24 hours. Solana is trading at $71.12, up 1.2% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 64649.74,
-        "change": 0.83
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 1809.46,
-        "change": 2.32
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 71.12,
-        "change": 1.24
-      }
-    ],
-    "headlines": [
-      {
-        "title": "Enterprise blockchain is going to come back from the dead",
-        "link": "https://cointelegraph.com/opinion/enterprise-blockchain-come-back-from-dead?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Here’s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Bitcoin falls to four-month low near $62K as crypto selloff deepens",
-        "link": "https://cointelegraph.com/markets/bitcoin-four-month-low-62k-crypto-market-selloff?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Coinone warns of phishing, identity theft after customer data breach",
-        "link": "https://cointelegraph.com/news/coinone-data-breach-phishing-identity-theft-customer-information?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "RWA protocol stUSDT winds down three years after $2.3B TVL peak",
-        "link": "https://cointelegraph.com/news/rwa-protocol-stusdt-winds-down-three-years-after-23b-tvl-peak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Microsoft confirms global outage resolved, rules out cyberattack",
-        "link": "https://cointelegraph.com/news/microsoft-365-outage-resolved-cyberattack-ruled-out?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "MegaETH parent cuts 20% of staff amid restructuring, AI push",
-        "link": "https://cointelegraph.com/news/megaeth-parent-cuts-20-percent-staff-ai-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Bitcoin ETFs shed $2.35B in 2 weeks, BlackRock’s losing streak hits 11",
-        "link": "https://cointelegraph.com/markets/bitcoin-etf-outflows-2-35-billion-blackrock-11-session-streak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-11-15T14:42:34.817Z"
   }
 ]
