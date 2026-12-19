@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-12-19",
+    "date": "2026-12-19",
+    "title": "Crypto Market Recap — December 19, 2026",
+    "summary": "Bitcoin is trading at $47,251, up 3.4% over the last 24 hours. Ethereum is trading at $1,564, up 3.2% over the last 24 hours. Solana is trading at $60.3, up 4.5% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 47251.13,
+        "change": 3.4
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1563.54,
+        "change": 3.21
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 60.3,
+        "change": 4.54
+      }
+    ],
+    "headlines": [
+      {
+        "title": "Binance restricts KuCoin transactions following EU sanctions",
+        "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+        "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+        "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+        "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+        "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+        "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bitget secures Dubai license for spot and margin crypto trading",
+        "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-12-19T13:11:24.516Z"
+  },
+  {
     "id": "digest-2026-12-18",
     "date": "2026-12-18",
     "title": "Crypto Market Recap — December 18, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-17T16:50:59.431Z"
-  },
-  {
-    "id": "digest-2026-11-16",
-    "date": "2026-11-16",
-    "title": "Crypto Market Recap — November 16, 2026",
-    "summary": "Bitcoin is trading at $64,581, down 1.1% over the last 24 hours. Ethereum is trading at $1,822, down 0.7% over the last 24 hours. Solana is trading at $71.1, down 2.2% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 64580.7,
-        "change": -1.12
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 1822.24,
-        "change": -0.67
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 71.1,
-        "change": -2.24
-      }
-    ],
-    "headlines": [
-      {
-        "title": "Bitcoin price fails to hold $65K as US stocks drop further on AI nerves",
-        "link": "https://cointelegraph.com/markets/bitcoin-price-fails-to-hold-65k-us-stocks-drop-on-ai-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Zelle picks Solana for ZelleUSD stablecoin and international payments",
-        "link": "https://cointelegraph.com/news/zelle-solana-zelleusd-stablecoin-international-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Lighter pauses withdrawals after reported $10M account theft",
-        "link": "https://cointelegraph.com/news/lighter-dex-pauses-withdrawals-10m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Here’s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Banks are banning AI agents over security... and competition concerns",
-        "link": "https://cointelegraph.com/magazine/banks-are-banning-ai-agents-over-security-and-competition-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Strategy buys $33M in Bitcoin, spends $228M on STRC buybacks",
-        "link": "https://cointelegraph.com/news/strategy-buy-485-bitcoin-228-million-strc-buyback?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Binance Pay Later offers credit backed by Bitcoin, Ether and BNB holdings",
-        "link": "https://cointelegraph.com/news/binance-pay-later-crypto-backed-credit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "HKMA, Swift explore tokenized deposits for cross-border bank payments",
-        "link": "https://cointelegraph.com/news/hkma-swift-tokenized-deposits-cross-border-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-11-16T16:57:45.142Z"
   }
 ]
