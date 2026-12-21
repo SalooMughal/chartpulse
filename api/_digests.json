@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-12-21",
+    "date": "2026-12-21",
+    "title": "Crypto Market Recap — December 21, 2026",
+    "summary": "Bitcoin is trading at $45,302, down 2.4% over the last 24 hours. Ethereum is trading at $1,484, down 3.6% over the last 24 hours. Solana is trading at $57.72, down 2.9% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 45301.71,
+        "change": -2.37
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1484.37,
+        "change": -3.63
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 57.72,
+        "change": -2.93
+      }
+    ],
+    "headlines": [
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Aptos community approves post-quantum signatures with 100% support",
+        "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+        "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+        "link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+        "link": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "US Senate confirms four new SEC, CFTC commissioners",
+        "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
+        "link": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+        "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-12-21T16:49:18.861Z"
+  },
+  {
     "id": "digest-2026-12-20",
     "date": "2026-12-20",
     "title": "Crypto Market Recap — December 20, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-19T16:30:40.277Z"
-  },
-  {
-    "id": "digest-2026-11-18",
-    "date": "2026-11-18",
-    "title": "Crypto Market Recap — November 18, 2026",
-    "summary": "Bitcoin is trading at $62,503, down 3.7% over the last 24 hours. Ethereum is trading at $1,752, down 3.9% over the last 24 hours. Solana is trading at $72.64, down 3.3% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 62503.32,
-        "change": -3.65
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 1751.59,
-        "change": -3.87
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 72.64,
-        "change": -3.29
-      }
-    ],
-    "headlines": [
-      {
-        "title": "Bitcoin Covenants Part 6: FE Covenants — Enforcing covenants through cryptographically restricted signing keys",
-        "link": "https://cointelegraph.com/research/bitcoin-covenants-part-6-fe-covenants-enforcing-covenants-through-cryptographically-restricted-signing-keys?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "CoinShares sells all treasury ETH, halves SOL holdings for buybacks",
-        "link": "https://cointelegraph.com/news/coinshares-sells-eth-treasury-holdings-halves-sol-share-buybacks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Here’s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Sanctions fears loom over Russia’s regulated crypto trading launch",
-        "link": "https://cointelegraph.com/news/sanctions-fears-russia-crypto-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "How to preserve wealth and access funds during a national emergency",
-        "link": "https://cointelegraph.com/magazine/how-to-preserve-wealth-and-access-it-during-a-national-emergency?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Tokenized Nvidia market cap surges 159% amid Jensen Huang’s exit",
-        "link": "https://cointelegraph.com/news/tokenized-nvidia-cap-rises-158-stock-loses-750b?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Bitwise seeks Texas Stock Exchange listing for Zcash ETF",
-        "link": "https://cointelegraph.com/news/bitwise-zcash-etf-texas-stock-exchange-listing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Bitcoin steadies after Nvidia’s earnings beat as $60K bids stand out",
-        "link": "https://cointelegraph.com/markets/bitcoin-60k-liquidity-stocks-gain-nvidia-1158b-earnings-beat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-11-18T16:24:31.394Z"
   }
 ]
