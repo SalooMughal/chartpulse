@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-12-22",
+    "date": "2026-12-22",
+    "title": "Crypto Market Recap — December 22, 2026",
+    "summary": "Bitcoin is trading at $45,333, up 0.7% over the last 24 hours. Ethereum is trading at $1,471, down 1.0% over the last 24 hours. Solana is trading at $57.45, down 0.9% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 45333,
+        "change": 0.75
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1470.68,
+        "change": -1.02
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 57.45,
+        "change": -0.91
+      }
+    ],
+    "headlines": [
+      {
+        "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+        "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+        "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+        "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+        "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+        "link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+        "link": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Eclipse announces wind-down 2 years after mainnet launch",
+        "link": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-12-22T14:56:55.544Z"
+  },
+  {
     "id": "digest-2026-12-21",
     "date": "2026-12-21",
     "title": "Crypto Market Recap — December 21, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-20T16:04:57.822Z"
-  },
-  {
-    "id": "digest-2026-11-19",
-    "date": "2026-11-19",
-    "title": "Crypto Market Recap — November 19, 2026",
-    "summary": "Bitcoin is trading at $62,962, down 0.0% over the last 24 hours. Ethereum is trading at $1,775, up 0.0% over the last 24 hours. Solana is trading at $73.43, down 0.2% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 62962.46,
-        "change": -0.03
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 1775.35,
-        "change": 0.04
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 73.43,
-        "change": -0.16
-      }
-    ],
-    "headlines": [
-      {
-        "title": "Anthropic shares expected to open 26.5% above $83 IPO price",
-        "link": "https://cointelegraph.com/markets/anthropic-shares-expected-to-open-above-83-ipo-price?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Here’s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Ethereum’s new DeFi security tool raises questions over censorship",
-        "link": "https://cointelegraph.com/magazine/ethereums-new-defi-security-tool-raises-questions-over-censorship?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Hong Kong adds Hyperliquid to list of ‘suspicious’ crypto platforms",
-        "link": "https://cointelegraph.com/news/hyperliquid-hong-kong-regulators-alert-list?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "GTA VI publisher racks up nearly 3x Nvidia’s tokenized stock volume",
-        "link": "https://cointelegraph.com/news/gta-vi-launch-tokenized-ttwo-trade-triple-nvidia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Sweden’s H100 could tap Bitcoin trading pool to fund share buybacks",
-        "link": "https://cointelegraph.com/news/swedens-h100-13m-q3-loss-share-buyback-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "IOSCO warns quantum upgrades could slow blockchains, leave security gaps",
-        "link": "https://cointelegraph.com/news/iosco-quantum-blockchain-upgrades-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Singapore settles $77.5M tokenized bill sale with wholesale CBDC",
-        "link": "https://cointelegraph.com/news/mas-issues-77m-tokenized-bills-singapore-dollar-test-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-11-19T16:30:40.277Z"
   }
 ]
