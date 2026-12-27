@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-12-27",
+    "date": "2026-12-27",
+    "title": "Crypto Market Recap — December 27, 2026",
+    "summary": "Bitcoin is trading at $49,755, up 0.9% over the last 24 hours. Ethereum is trading at $1,595, up 1.1% over the last 24 hours. Solana is trading at $60.3, up 0.6% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 49754.78,
+        "change": 0.91
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1595.26,
+        "change": 1.09
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 60.3,
+        "change": 0.63
+      }
+    ],
+    "headlines": [
+      {
+        "title": "The West is building walls. Build your plan B first",
+        "link": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+        "link": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+        "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+        "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+        "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+        "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+        "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-12-27T14:28:36.328Z"
+  },
+  {
     "id": "digest-2026-12-26",
     "date": "2026-12-26",
     "title": "Crypto Market Recap — December 26, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-25T17:56:01.201Z"
-  },
-  {
-    "id": "digest-2026-11-24",
-    "date": "2026-11-24",
-    "title": "Crypto Market Recap — November 24, 2026",
-    "summary": "Bitcoin is trading at $59,998, down 1.9% over the last 24 hours. Ethereum is trading at $1,682, down 1.5% over the last 24 hours. Solana is trading at $69.5, down 3.4% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 59998.35,
-        "change": -1.95
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 1682.47,
-        "change": -1.52
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 69.5,
-        "change": -3.39
-      }
-    ],
-    "headlines": [
-      {
-        "title": "CFTC sets new prediction market rules as more firms seek US entry",
-        "link": "https://cointelegraph.com/news/cftc-new-prediction-market-rules-firms-seek-us-entry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "BlackRock launches tokenized money market fund accepting stablecoins in Hong Kong",
-        "link": "https://cointelegraph.com/news/blackrock-launches-tokenized-money-market-fund-stablecoins-hong-kong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Bitcoin slides amid US tariff nerves as Anthropic falls below IPO price",
-        "link": "https://cointelegraph.com/markets/bitcoin-slides-us-tariff-nerves-anthropic-falls-ipo-price?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "How South Korea’s proposed 20% cap could change who runs Upbit",
-        "link": "https://cointelegraph.com/news/how-south-koreas-proposed-20-cap-could-change-who-runs-upbit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "USDT buyers face 22% VAT when Moscow Exchange opens crypto trading",
-        "link": "https://cointelegraph.com/news/russia-usdt-buyer-face-22-tax-december-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Swiss central bank, UBS and SIX study ledger for tokenized settlement",
-        "link": "https://cointelegraph.com/news/swiss-central-bank-ubs-six-explore-ledger-tokenized-settlement?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Sky lender proposes buyback of up to $50M to fund stUSDS withdrawals",
-        "link": "https://cointelegraph.com/news/sky-community-proposes-50m-buybacks-stusds-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Grayscale calls Bitcoin ‘oversold’ at $62K but warns of AI risks",
-        "link": "https://cointelegraph.com/markets/bitcoin-oversold-ai-risks-grayscale?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-11-24T18:50:55.234Z"
   }
 ]
