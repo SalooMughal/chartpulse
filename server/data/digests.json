@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-12-28",
+    "date": "2026-12-28",
+    "title": "Crypto Market Recap — December 28, 2026",
+    "summary": "Bitcoin is trading at $48,565, down 1.4% over the last 24 hours. Ethereum is trading at $1,542, down 2.3% over the last 24 hours. Solana is trading at $58.98, down 1.3% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 48564.52,
+        "change": -1.39
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1541.96,
+        "change": -2.26
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 58.98,
+        "change": -1.31
+      }
+    ],
+    "headlines": [
+      {
+        "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+        "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+        "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Vietnam grants first crypto exchange license to SCEX",
+        "link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
+        "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
+        "link": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Can crypto self-custody survive the next decade?",
+        "link": "https://cointelegraph.com/magazine/self-custody-hardware-wallets-next-decade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
+        "link": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-12-28T17:42:18.278Z"
+  },
+  {
     "id": "digest-2026-12-27",
     "date": "2026-12-27",
     "title": "Crypto Market Recap — December 27, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-26T17:40:58.897Z"
-  },
-  {
-    "id": "digest-2026-11-25",
-    "date": "2026-11-25",
-    "title": "Crypto Market Recap — November 25, 2026",
-    "summary": "Bitcoin is trading at $59,551, down 0.3% over the last 24 hours. Ethereum is trading at $1,674, down 0.2% over the last 24 hours. Solana is trading at $69.32, down 0.4% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 59551.08,
-        "change": -0.32
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 1674.3,
-        "change": -0.2
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 69.32,
-        "change": -0.36
-      }
-    ],
-    "headlines": [
-      {
-        "title": "Bitcoin falls toward $57K amid US tariff fears, hot PCE data as Nasdaq drops 4%",
-        "link": "https://cointelegraph.com/markets/bitcoin-falls-57k-us-tariff-pce-data-nasdaq-drops?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Nvidia agrees to $290M settlement over crypto mining revenue disclosures",
-        "link": "https://cointelegraph.com/news/nvidia-agrees-290m-settlement-crypto-mining-revenue-disclosures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "FCC authorizes SpaceX to deploy 1M satellites for orbital AI data centers",
-        "link": "https://cointelegraph.com/news/fcc-authorizes-spacex-1m-satellites-orbital-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Ex-FTX COO calls out Netflix over CZ’s ‘Asian mafia’ portrayal",
-        "link": "https://cointelegraph.com/news/ftx-coo-netflix-portrayal-binance-founder-racist?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Here’s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Ukraine passes bill to legalize crypto and tax profits at 23%",
-        "link": "https://cointelegraph.com/news/ukraine-passes-bill-crypto-regulation-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Japan’s SBI, SMFG launch Solana venture for stablecoins, tokenization",
-        "link": "https://cointelegraph.com/news/sbi-smfg-solana-global-stablecoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Hong Kong launches tokenized debt platform with 24-hour settlement",
-        "link": "https://cointelegraph.com/news/hong-kong-central-bank-platform-tokenized-debt-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-11-25T17:56:01.201Z"
   }
 ]
