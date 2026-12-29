@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-12-29",
+    "date": "2026-12-29",
+    "title": "Crypto Market Recap — December 29, 2026",
+    "summary": "Bitcoin is trading at $48,313, down 1.3% over the last 24 hours. Ethereum is trading at $1,544, down 1.8% over the last 24 hours. Solana is trading at $59.58, down 0.8% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 48312.91,
+        "change": -1.33
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1544.32,
+        "change": -1.82
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 59.58,
+        "change": -0.78
+      }
+    ],
+    "headlines": [
+      {
+        "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+        "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+        "link": "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+        "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+        "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+        "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Crypto’s biggest market winners and losers of 2026",
+        "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+        "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-12-29T15:44:21.693Z"
+  },
+  {
     "id": "digest-2026-12-28",
     "date": "2026-12-28",
     "title": "Crypto Market Recap — December 28, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-27T17:25:40.613Z"
-  },
-  {
-    "id": "digest-2026-11-26",
-    "date": "2026-11-26",
-    "title": "Crypto Market Recap — November 26, 2026",
-    "summary": "Bitcoin is trading at $60,371, down 0.0% over the last 24 hours. Ethereum is trading at $1,692, up 0.1% over the last 24 hours. Solana is trading at $70.86, up 0.7% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 60370.96,
-        "change": -0.02
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 1691.76,
-        "change": 0.08
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 70.86,
-        "change": 0.7
-      }
-    ],
-    "headlines": [
-      {
-        "title": "BIS chief Pablo Hernández de Cos set to become next ECB president: FT",
-        "link": "https://cointelegraph.com/news/bis-chief-pablo-hernndez-de-cos-next-ecb-president?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "How EU brokers could lose access to Kyrgyz crypto exchanges",
-        "link": "https://cointelegraph.com/news/how-eu-brokers-could-lose-access-to-kyrgyz-crypto-exchanges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Nasdaq exec pushes for common EU rules on tokenized securities",
-        "link": "https://cointelegraph.com/news/nasdaq-exec-eu-wide-legal-framework-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Here’s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "7 bizarre things crypto whales spent a fortune on",
-        "link": "https://cointelegraph.com/magazine/7-bizarre-things-crypto-whales-spent-a-fortune-on?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Vitalik Buterin calls for verifiable chips as hardware wallet threats evolve",
-        "link": "https://cointelegraph.com/news/vitalik-buterin-verifiable-chips-hardware-wallet-threats-evolve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Standard Chartered’s Zodia Custody suffers data breach",
-        "link": "https://cointelegraph.com/news/standard-chartered-zodia-suffers-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Bitcoin price eyes $61K as Talos warns of thin Thanksgiving liquidity",
-        "link": "https://cointelegraph.com/markets/bitcoin-price-talos-warns-thin-thanksgiving-liquidity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-11-26T17:40:58.897Z"
   }
 ]
