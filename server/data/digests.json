@@ -1,5 +1,90 @@
 [
   {
+    "id": "digest-2026-12-30",
+    "date": "2026-12-30",
+    "title": "Crypto Market Recap — December 30, 2026",
+    "summary": "Bitcoin is trading at $49,067, up 2.2% over the last 24 hours. Ethereum is trading at $1,585, up 3.2% over the last 24 hours. Solana is trading at $60.44, up 1.9% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
+    "summarySource": "template",
+    "prices": [
+      {
+        "sym": "BTC",
+        "name": "Bitcoin",
+        "price": 49067.41,
+        "change": 2.16
+      },
+      {
+        "sym": "ETH",
+        "name": "Ethereum",
+        "price": 1584.76,
+        "change": 3.18
+      },
+      {
+        "sym": "SOL",
+        "name": "Solana",
+        "price": 60.44,
+        "change": 1.94
+      }
+    ],
+    "headlines": [
+      {
+        "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+        "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+        "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+        "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+        "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+        "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+        "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      },
+      {
+        "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+        "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph"
+      }
+    ],
+    "events": [],
+    "openSignals": [
+      {
+        "symbol": "BTC/USDT",
+        "market": "futures",
+        "direction": "LONG",
+        "entry": "62,400 - 62,900"
+      },
+      {
+        "symbol": "ETH/USDT",
+        "market": "futures",
+        "direction": "SHORT",
+        "entry": "2,420 - 2,450"
+      }
+    ],
+    "generatedAt": "2026-12-30T15:02:18.801Z"
+  },
+  {
     "id": "digest-2026-12-29",
     "date": "2026-12-29",
     "title": "Crypto Market Recap — December 29, 2026",
@@ -2463,90 +2548,5 @@
       }
     ],
     "generatedAt": "2026-11-28T16:07:24.948Z"
-  },
-  {
-    "id": "digest-2026-11-27",
-    "date": "2026-11-27",
-    "title": "Crypto Market Recap — November 27, 2026",
-    "summary": "Bitcoin is trading at $59,867, down 1.0% over the last 24 hours. Ethereum is trading at $1,669, down 1.1% over the last 24 hours. Solana is trading at $71.97, up 1.5% over the last 24 hours. As always, manage risk: size positions from your stop loss, not from conviction.",
-    "summarySource": "template",
-    "prices": [
-      {
-        "sym": "BTC",
-        "name": "Bitcoin",
-        "price": 59866.65,
-        "change": -1.04
-      },
-      {
-        "sym": "ETH",
-        "name": "Ethereum",
-        "price": 1669.14,
-        "change": -1.09
-      },
-      {
-        "sym": "SOL",
-        "name": "Solana",
-        "price": 71.97,
-        "change": 1.47
-      }
-    ],
-    "headlines": [
-      {
-        "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-        "link": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "What was Coinbase worth while Nasdaq was closed?",
-        "link": "https://cointelegraph.com/news/what-was-coinbase-worth-while-nasdaq-was-closed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
-        "link": "https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Here’s what happened in crypto today",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Brazil’s stock exchange pushes stablecoin launch back to 2027",
-        "link": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Austria-supervised crypto firms report 20.4B euros in H1 trading volume",
-        "link": "https://cointelegraph.com/news/austria-supervised-crypto-firms-report-204b-h1-volume?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives",
-        "link": "https://cointelegraph.com/markets/bitcoin-supply-metric-new-capitulation-signal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      },
-      {
-        "title": "Bluefin to shut down perps, refocus on spot trading and tokenized RWAs",
-        "link": "https://cointelegraph.com/news/bluefin-shut-down-perps-refocus-spot-trading-tokenized-rwas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "source": "Cointelegraph"
-      }
-    ],
-    "events": [],
-    "openSignals": [
-      {
-        "symbol": "BTC/USDT",
-        "market": "futures",
-        "direction": "LONG",
-        "entry": "62,400 - 62,900"
-      },
-      {
-        "symbol": "ETH/USDT",
-        "market": "futures",
-        "direction": "SHORT",
-        "entry": "2,420 - 2,450"
-      }
-    ],
-    "generatedAt": "2026-11-27T17:25:40.613Z"
   }
 ]
